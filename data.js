@@ -55,7 +55,7 @@ const PARTICIPANTS = [
   {
     id: "p4",
     name: "Munjal",
-    pin: "1805",
+    pin: "2708",
     theme: "butter",
     items: [
       { title: "Clay Chicken", image: "photos/clay-chicken.jpg", tip: "Sculpt a plump egg body, tiny wing bumps, and a bright orange beak." },
