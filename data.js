@@ -22,7 +22,7 @@ const PARTICIPANTS = [
   {
     id: "p1",
     name: "Kiran Sir",
-    pin: "1408",
+    pin: "2108",
     theme: "peach",
     items: [
       { title: "Clay Hello Kitty", image: "photos/clay-hello-kitty.jpg", tip: "Shape a smooth oval head, add pointy ears, and a tiny pink bow." },
@@ -33,7 +33,7 @@ const PARTICIPANTS = [
   {
     id: "p2",
     name: "Sushil",
-    pin: "2903",
+    pin: "1906",
     theme: "mint",
     items: [
       { title: "Clay Crab", image: "photos/clay-crab.jpg", tip: "Roll a flat round shell, six tiny legs, and two chunky front claws." },
@@ -44,7 +44,7 @@ const PARTICIPANTS = [
   {
     id: "p3",
     name: "Namrata",
-    pin: "0711",
+    pin: "1234",
     theme: "lavender",
     items: [
       { title: "Purple Clay Monster", image: "photos/clay-purple-monster.jpg", tip: "Make one big eye in the center and press lime-green spikes down the back." },
@@ -66,7 +66,7 @@ const PARTICIPANTS = [
   {
     id: "p5",
     name: "Renee",
-    pin: "2309",
+    pin: "2109",
     theme: "pink",
     items: [
       { title: "Clay Rainbow", image: "photos/clay-rainbow.jpg", tip: "Roll colorful clay ropes, arch them together, and tuck fluffy clouds below." },
@@ -77,7 +77,7 @@ const PARTICIPANTS = [
   {
     id: "p6",
     name: "Gurleen",
-    pin: "0407",
+    pin: "3112",
     theme: "peach",
     items: [
       { title: "Clay Giraffe", image: "photos/clay-giraffe.jpg", tip: "Stretch a long neck, add tiny ossicones, and press flat brown spots." },
@@ -88,7 +88,7 @@ const PARTICIPANTS = [
   {
     id: "p7",
     name: "Sukruti",
-    pin: "1512",
+    pin: "1805",
     theme: "mint",
     items: [
       { title: "Butterfly Clay Charm", image: "photos/clay-butterfly.jpg", tip: "Pinch four teardrop wings in pairs and join them with a slender body." },
@@ -99,7 +99,7 @@ const PARTICIPANTS = [
   {
     id: "p8",
     name: "Ambuj",
-    pin: "2601",
+    pin: "2010",
     theme: "lavender",
     items: [
       { title: "Ladybug on a Leaf", image: "photos/clay-ladybug-leaf.jpg", tip: "Flatten a veined green leaf base and perch a spotted red dome on top." },
@@ -110,7 +110,7 @@ const PARTICIPANTS = [
   {
     id: "p9",
     name: "Rupesh",
-    pin: "3004",
+    pin: "0701",
     theme: "butter",
     items: [
       { title: "Flower Magnet", image: "photos/clay-flower-magnet.jpg", tip: "Arrange five rounded petals around a sunny yellow center." },
@@ -121,7 +121,7 @@ const PARTICIPANTS = [
   {
     id: "p10",
     name: "Neeraj",
-    pin: "1106",
+    pin: "1805",
     theme: "pink",
     items: [
       { title: "Clay Grapes", image: "photos/clay-grapes.jpg", tip: "Cluster tiny purple balls into a cone and top with a curly green stem." },
@@ -132,7 +132,7 @@ const PARTICIPANTS = [
   {
     id: "p11",
     name: "Abbha",
-    pin: "1902",
+    pin: "0708",
     theme: "peach",
     items: [
       { title: "Autumn Flower Frame", image: "photos/clay-autumn-frame.jpg", tip: "Shape a mini frame and decorate the corners with warm autumn blooms." },
@@ -143,7 +143,7 @@ const PARTICIPANTS = [
   {
     id: "p12",
     name: "Pallavi",
-    pin: "0810",
+    pin: "1908",
     theme: "mint",
     items: [
       { title: "Clay Collection Pick", image: "photos/clay-collection.jpg", tip: "Pick one standout piece from this collection to recreate in clay." },
