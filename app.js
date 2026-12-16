@@ -7,6 +7,7 @@
 
   const activityTitleEl = document.getElementById("activityTitle");
   const activitySubtitleEl = document.getElementById("activitySubtitle");
+  const heroCountTextEl = document.getElementById("heroCountText");
 
   const pickerView = document.getElementById("pickerView");
   const pinView = document.getElementById("pinView");
@@ -357,6 +358,9 @@
   lightboxBackdrop.addEventListener("click", closeLightbox);
 
   // Init
+  if (heroCountTextEl && Array.isArray(PARTICIPANTS)) {
+    heroCountTextEl.textContent = `${PARTICIPANTS.length} Friends • 3 Challenges Each`;
+  }
   renderParticipantPicker();
   const savedId = getUnlockedId();
   if (savedId) {

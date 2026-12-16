@@ -21,7 +21,7 @@ const CLAY_CONFIG = {
 const PARTICIPANTS = [
   {
     id: "p1",
-    name: "Maya",
+    name: "Kiran Sir",
     pin: "1408",
     theme: "peach",
     items: [
@@ -32,7 +32,7 @@ const PARTICIPANTS = [
   },
   {
     id: "p2",
-    name: "Leo",
+    name: "Sushil",
     pin: "2903",
     theme: "mint",
     items: [
@@ -43,7 +43,7 @@ const PARTICIPANTS = [
   },
   {
     id: "p3",
-    name: "Samira",
+    name: "Namrata",
     pin: "0711",
     theme: "lavender",
     items: [
@@ -54,7 +54,7 @@ const PARTICIPANTS = [
   },
   {
     id: "p4",
-    name: "Noah",
+    name: "Munjal",
     pin: "1805",
     theme: "butter",
     items: [
@@ -65,7 +65,7 @@ const PARTICIPANTS = [
   },
   {
     id: "p5",
-    name: "Chloe",
+    name: "Renee",
     pin: "2309",
     theme: "pink",
     items: [
@@ -76,7 +76,7 @@ const PARTICIPANTS = [
   },
   {
     id: "p6",
-    name: "Arjun",
+    name: "Gurleen",
     pin: "0407",
     theme: "peach",
     items: [
@@ -87,7 +87,7 @@ const PARTICIPANTS = [
   },
   {
     id: "p7",
-    name: "Zoe",
+    name: "Sukruti",
     pin: "1512",
     theme: "mint",
     items: [
@@ -98,7 +98,7 @@ const PARTICIPANTS = [
   },
   {
     id: "p8",
-    name: "Mateo",
+    name: "Ambuj",
     pin: "2601",
     theme: "lavender",
     items: [
@@ -109,7 +109,7 @@ const PARTICIPANTS = [
   },
   {
     id: "p9",
-    name: "Hana",
+    name: "Rupesh",
     pin: "3004",
     theme: "butter",
     items: [
@@ -120,7 +120,7 @@ const PARTICIPANTS = [
   },
   {
     id: "p10",
-    name: "Liam",
+    name: "Neeraj",
     pin: "1106",
     theme: "pink",
     items: [
@@ -131,7 +131,7 @@ const PARTICIPANTS = [
   },
   {
     id: "p11",
-    name: "Priya",
+    name: "Abbha",
     pin: "1902",
     theme: "peach",
     items: [
@@ -142,24 +142,13 @@ const PARTICIPANTS = [
   },
   {
     id: "p12",
-    name: "Felix",
+    name: "Pallavi",
     pin: "0810",
     theme: "mint",
     items: [
       { title: "Rocket Ship", image: "images/34-rocket.svg", tip: "Add three triangular fins, a round porthole, and fiery exhaust." },
       { title: "Pretzel", image: "images/35-pretzel.svg", tip: "Roll one long even rope, loop it into a twist, and dot with salt." },
       { title: "Hedgehog", image: "images/36-hedgehog.svg", tip: "Pinch tiny spikes across the back of a teardrop-shaped body." }
-    ]
-  },
-  {
-    id: "p13",
-    name: "Nadia",
-    pin: "2508",
-    theme: "lavender",
-    items: [
-      { title: "Candle in Holder", image: "images/37-candle.svg", tip: "Set a tapered pillar with melted drips in a saucer with a handle." },
-      { title: "Watermelon Slice", image: "images/38-watermelon.svg", tip: "Layer green rind, thin white strip, red wedge, and teardrop seeds." },
-      { title: "Bumblebee", image: "images/39-bumblebee.svg", tip: "Wrap dark stripes around a plump oval and press on translucent wings." }
     ]
   }
 ];
