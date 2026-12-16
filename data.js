@@ -2,7 +2,7 @@
  * ============================================================================
  * CLAY CLUB — PARTICIPANTS & CHALLENGE ASSIGNMENTS
  * ============================================================================
- * Edit this file to customize your 13 friends' names, 4-digit DD-MM birthday
+ * Edit this file to customize your 12 friends' names, 4-digit DD-MM birthday
  * PINs, and their 3 pre-assigned clay challenges.
  *
  * Tips:
@@ -26,8 +26,8 @@ const PARTICIPANTS = [
     theme: "peach",
     items: [
       { title: "Clay Hello Kitty", image: "photos/clay-hello-kitty.jpg", tip: "Shape a smooth oval head, add pointy ears, and a tiny pink bow." },
-      { title: "Spotted Mushroom", image: "images/01-spotted-mushroom.svg", tip: "Roll a chubby stem and a dome cap with tiny white clay dots." },
-      { title: "Tiny Espresso Mug", image: "images/03-espresso-mug.svg", tip: "Pinch a cozy cup and attach a curved C-shaped handle." }
+      { title: "Spotted Mushroom", image: "photos/clay-mushroom.jpg", tip: "Roll a chubby stem and a dome cap with tiny clay spots." },
+      { title: "Mini Clay Acorn", image: "photos/clay-acorn.jpg", tip: "Texture a rounded cap on top of a smooth oval nut." }
     ]
   },
   {
@@ -37,8 +37,8 @@ const PARTICIPANTS = [
     theme: "mint",
     items: [
       { title: "Clay Crab", image: "photos/clay-crab.jpg", tip: "Roll a flat round shell, six tiny legs, and two chunky front claws." },
-      { title: "Potted Cactus", image: "images/05-potted-cactus.svg", tip: "Start with a terracotta pot, then add a ribbed green cactus." },
-      { title: "Crescent Moon", image: "images/06-crescent-moon.svg", tip: "Flatten a ball and carve or bend a gentle C-curve." }
+      { title: "Cute Clay Cloud", image: "photos/clay-cloud.jpg", tip: "Join fluffy white clay puffs together and add a tiny smile." },
+      { title: "Clay Pear", image: "photos/clay-pear.jpg", tip: "Taper one end of a green ball and top with a tiny brown stem." }
     ]
   },
   {
@@ -48,8 +48,8 @@ const PARTICIPANTS = [
     theme: "lavender",
     items: [
       { title: "Purple Clay Monster", image: "photos/clay-purple-monster.jpg", tip: "Make one big eye in the center and press lime-green spikes down the back." },
-      { title: "Frosted Donut", image: "images/07-frosted-donut.svg", tip: "Poke a hole through a plump disc and drape wavy icing on top." },
-      { title: "Little Whale", image: "images/08-little-whale.svg", tip: "Sculpt a teardrop body with a forked tail and water spout." }
+      { title: "Clay Octopus", image: "photos/clay-octopus.jpg", tip: "Roll eight curly tentacles and tuck them under a round head." },
+      { title: "Clay Charm #1", image: "photos/clay-charm-1.jpg", tip: "Sculpt the key shapes first, then press on tiny surface details." }
     ]
   },
   {
@@ -59,8 +59,8 @@ const PARTICIPANTS = [
     theme: "butter",
     items: [
       { title: "Clay Chicken", image: "photos/clay-chicken.jpg", tip: "Sculpt a plump egg body, tiny wing bumps, and a bright orange beak." },
-      { title: "Slice of Pizza", image: "images/11-pizza-slice.svg", tip: "Roll a thick crust edge on a triangle and add tiny pepperoni discs." },
-      { title: "Snail with Swirl Shell", image: "images/12-snail.svg", tip: "Coil a long clay snake into a spiral shell on a smooth body." }
+      { title: "Clay Penguin", image: "photos/clay-penguin.jpg", tip: "Layer a white belly onto a dark oval body and add tiny flippers." },
+      { title: "Clay Charm #2", image: "photos/clay-charm-2.jpg", tip: "Start with simple spheres and cylinders, then blend the seams." }
     ]
   },
   {
@@ -70,8 +70,8 @@ const PARTICIPANTS = [
     theme: "pink",
     items: [
       { title: "Clay Rainbow", image: "photos/clay-rainbow.jpg", tip: "Roll colorful clay ropes, arch them together, and tuck fluffy clouds below." },
-      { title: "Chubby Frog", image: "images/14-chubby-frog.svg", tip: "Add two big round eye bumps on top of a wide, happy head." },
-      { title: "Teapot", image: "images/15-teapot.svg", tip: "Combine a round belly, a curved spout, a handle, and a knobbed lid." }
+      { title: "Clay Pumpkin", image: "photos/clay-pumpkin.jpg", tip: "Score vertical ridges around an orange ball and twist a green stem." },
+      { title: "Clay Charm #3", image: "photos/clay-charm-3.jpg", tip: "Keep proportions balanced and use a toothpick for crisp textures." }
     ]
   },
   {
@@ -81,8 +81,8 @@ const PARTICIPANTS = [
     theme: "peach",
     items: [
       { title: "Clay Giraffe", image: "photos/clay-giraffe.jpg", tip: "Stretch a long neck, add tiny ossicones, and press flat brown spots." },
-      { title: "Retro Camera", image: "images/16-retro-camera.svg", tip: "Build a rounded rectangle, a layered cylinder lens, and a shutter button." },
-      { title: "Croissant", image: "images/17-croissant.svg", tip: "Roll a triangle, curl it inward, and score gentle curved ridges." }
+      { title: "Clay Owl", image: "photos/clay-owl.jpg", tip: "Press two big round eyes and a tiny beak onto a plump teardrop body." },
+      { title: "Clay Charm #4", image: "photos/clay-charm-4.jpg", tip: "Smooth out fingerprints gently before adding tiny finishing accents." }
     ]
   },
   {
@@ -92,8 +92,8 @@ const PARTICIPANTS = [
     theme: "mint",
     items: [
       { title: "Butterfly Clay Charm", image: "photos/clay-butterfly.jpg", tip: "Pinch four teardrop wings in pairs and join them with a slender body." },
-      { title: "Boba Tea Cup", image: "images/20-boba-cup.svg", tip: "Add tiny dark pearls at the bottom and a thick angled straw." },
-      { title: "Smiling Avocado", image: "images/02-smiling-avocado.svg", tip: "Press a round brown pit into a pear-shaped green base." }
+      { title: "Colorful Clay Fish", image: "photos/clay-fish.jpg", tip: "Shape a plump body, fan out a tail fin, and add bright scale dots." },
+      { title: "Clay Charm #5", image: "photos/clay-charm-5.jpg", tip: "Build from largest base shape to smallest details." }
     ]
   },
   {
@@ -103,8 +103,8 @@ const PARTICIPANTS = [
     theme: "lavender",
     items: [
       { title: "Ladybug on a Leaf", image: "photos/clay-ladybug-leaf.jpg", tip: "Flatten a veined green leaf base and perch a spotted red dome on top." },
-      { title: "Mini Volcano", image: "images/22-volcano.svg", tip: "Hollow a crater at the peak of a cone and trickle red lava down." },
-      { title: "Taco", image: "images/23-taco.svg", tip: "Fold a thin clay circle in half and tuck colorful fillings inside." }
+      { title: "Clay Orange", image: "photos/clay-orange.jpg", tip: "Roll a bright sphere, dimple the peel lightly, and add a tiny leaf." },
+      { title: "Clay Charm #6", image: "photos/clay-charm-6.jpg", tip: "Press pieces firmly together so they hold while drying." }
     ]
   },
   {
@@ -113,9 +113,9 @@ const PARTICIPANTS = [
     pin: "3004",
     theme: "butter",
     items: [
-      { title: "Flower Magnet", image: "photos/clay-flower-magnet.jpg", tip: "Arrange five rounded white petals around a sunny yellow center." },
-      { title: "Matcha Bowl & Whisk", image: "images/25-matcha-bowl.svg", tip: "Pinch a wide, shallow ceramic bowl with a tiny bamboo-style whisk." },
-      { title: "Origami-Style Fox", image: "images/26-little-fox.svg", tip: "Give a pointed snout a white tip and add a fluffy tail." }
+      { title: "Flower Magnet", image: "photos/clay-flower-magnet.jpg", tip: "Arrange five rounded petals around a sunny yellow center." },
+      { title: "Christmas Tree", image: "photos/clay-christmas-tree.jpg", tip: "Stack tiered green cones and dot them with colorful mini ornaments." },
+      { title: "Clay Charm #7", image: "photos/clay-charm-7.jpg", tip: "Take your time shaping clean curves and playful facial details." }
     ]
   },
   {
@@ -125,8 +125,8 @@ const PARTICIPANTS = [
     theme: "pink",
     items: [
       { title: "Clay Grapes", image: "photos/clay-grapes.jpg", tip: "Cluster tiny purple balls into a cone and top with a curly green stem." },
-      { title: "Campfire", image: "images/28-campfire.svg", tip: "Cross three brown clay logs and twist orange-yellow flames above." },
-      { title: "Burger", image: "images/29-burger.svg", tip: "Stack a bottom bun, patty, wavy cheese, lettuce, and sesame top bun." }
+      { title: "Clay Figure Pick #1", image: "photos/clay-idea-1.png", tip: "Recreate your favorite character or object from this reference!" },
+      { title: "Clay Mini Figure Set", image: "photos/clay-mini-figures.jpg", tip: "Pick one mini figure from the sheet and sculpt it in your style." }
     ]
   },
   {
@@ -136,8 +136,8 @@ const PARTICIPANTS = [
     theme: "peach",
     items: [
       { title: "Autumn Flower Frame", image: "photos/clay-autumn-frame.jpg", tip: "Shape a mini frame and decorate the corners with warm autumn blooms." },
-      { title: "Ice Cream Cone", image: "images/32-ice-cream-cone.svg", tip: "Score a waffle grid on a cone and swirl two scoops on top." },
-      { title: "Koala", image: "images/33-koala.svg", tip: "Make big fluffy ears and an oval dark nose on a round gray face." }
+      { title: "Clay Figure Pick #2", image: "photos/clay-idea-2.png", tip: "Recreate the featured figure with clean, bold clay shapes." },
+      { title: "Clay Animal Pick", image: "photos/clay-animals-set.jpg", tip: "Choose one adorable creature from this guide to sculpt." }
     ]
   },
   {
@@ -146,9 +146,9 @@ const PARTICIPANTS = [
     pin: "0810",
     theme: "mint",
     items: [
-      { title: "Rocket Ship", image: "images/34-rocket.svg", tip: "Add three triangular fins, a round porthole, and fiery exhaust." },
-      { title: "Pretzel", image: "images/35-pretzel.svg", tip: "Roll one long even rope, loop it into a twist, and dot with salt." },
-      { title: "Hedgehog", image: "images/36-hedgehog.svg", tip: "Pinch tiny spikes across the back of a teardrop-shaped body." }
+      { title: "Clay Collection Pick", image: "photos/clay-collection.jpg", tip: "Pick one standout piece from this collection to recreate in clay." },
+      { title: "Clay Creation Pick", image: "photos/clay-creations-1.jpg", tip: "Choose one fun creation from the sheet and make it yours." },
+      { title: "Clay Project Pick", image: "photos/clay-projects-1.jpg", tip: "Pick a project from this set and sculpt it step by step." }
     ]
   }
 ];
