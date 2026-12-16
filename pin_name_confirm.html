@@ -1,0 +1,276 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clay Club — Secret Code</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'cream-canvas': '#FFF9F2',
+        'cocoa-ink': '#4A322C',
+        'cocoa-muted': '#6B5B54',
+        'peach-clay': '#FFB59C',
+        'mint-clay': '#9DEEC4',
+        'lavender-clay': '#D5BBFF',
+        'butter-clay': '#FFE484',
+        'pink-clay': '#FFD9E1',
+        'light-primary': '#A63400',
+        'light-on-primary': '#FFEFEB',
+        'light-primary-container': '#FFB59C',
+        'light-on-primary-container': '#451000',
+        'light-secondary': '#0E6848',
+        'light-on-secondary': '#C8FFE0',
+        'light-secondary-container': '#9DEEC4',
+        'light-on-secondary-container': '#005A3D',
+        'light-tertiary': '#6A4B9F',
+        'light-on-tertiary': '#F9EFFF',
+        'light-tertiary-container': '#D5BBFF',
+        'light-on-tertiary-container': '#3F1E73',
+        'light-error': '#B31B25',
+        'light-on-error': '#FFEFEE',
+        'light-error-container': '#FFDAD7',
+        'light-on-error-container': '#570008',
+        'light-background': '#FFF9F2',
+        'light-on-background': '#392C26',
+        'light-surface': '#FFF9F2',
+        'light-surface-dim': '#F5DED4',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFEDE6',
+        'light-surface-container': '#FDE3D8',
+        'light-surface-container-high': '#F8DDD1',
+        'light-surface-container-highest': '#F3D7CB',
+        'light-on-surface': '#392C26',
+        'light-surface-variant': '#F3D7CB',
+        'light-on-surface-variant': '#685851',
+        'light-outline': '#4A322C',
+        'light-outline-variant': '#D8C2B9',
+        'light-butter': '#705D00',
+        'light-on-butter': '#FFFFFF',
+        'light-butter-container': '#FFE484',
+        'light-on-butter-container': '#221B00',
+        'light-pink': '#99405D',
+        'light-on-pink': '#FFFFFF',
+        'light-pink-container': '#FFD9E1',
+        'light-on-pink-container': '#3F001A',
+      },
+      borderRadius: {
+        'sm': '12px',
+        'DEFAULT': '18px',
+        'md': '24px',
+        'lg': '28px',
+        'xl': '36px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Baloo 2"', 'sans-serif'],
+        'headline': ['"Baloo 2"', 'sans-serif'],
+        'title': ['"Nunito"', 'sans-serif'],
+        'body': ['"Nunito"', 'sans-serif'],
+        'label': ['"Nunito"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['26px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '800' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.2px', fontWeight: '800' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'squish-press': '120ms',
+        'card-pop': '240ms',
+        'modal-enter': '280ms',
+      },
+      transitionDelay: {
+        'squish-press': '0ms',
+        'card-pop': '0ms',
+        'modal-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'squish-press': 'cubic-bezier(0.34, 1.56, 0.64, 1)',
+        'card-pop': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'modal-enter': 'cubic-bezier(0.2, 0.9, 0.3, 1.1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&amp;family=Nunito:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+  <style>
+    .clay-modal {
+      border: 3px solid #4A322C;
+      box-shadow: inset 0 6px 0 rgba(255, 255, 255, 0.8), 0 8px 0 #4A322C, 0 18px 32px rgba(74, 50, 44, 0.16);
+    }
+    .clay-btn {
+      border: 3px solid #4A322C;
+      box-shadow: inset 0 4px 0 rgba(255, 255, 255, 0.72), inset 0 -4px 0 rgba(74, 50, 44, 0.14), 0 5px 0 #4A322C;
+      transition: transform 120ms cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 120ms ease-out;
+    }
+    .clay-btn:hover:not(:disabled) {
+      transform: translateY(-1px);
+      box-shadow: inset 0 4px 0 rgba(255, 255, 255, 0.8), inset 0 -4px 0 rgba(74, 50, 44, 0.14), 0 6px 0 #4A322C;
+    }
+    .clay-btn:active:not(:disabled) {
+      transform: translateY(3px);
+      box-shadow: inset 0 3px 0 rgba(255, 255, 255, 0.55), inset 0 -2px 0 rgba(74, 50, 44, 0.16), 0 2px 0 #4A322C;
+    }
+  </style>
+</head>
+<body class="bg-light-surface-container text-cocoa-ink font-body antialiased">
+  <div class="min-h-[884px] w-full max-w-md mx-auto px-page-margin py-gutter-xl flex flex-col justify-between gap-gutter-lg" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Back Action -->
+    <header class="flex items-center justify-between">
+      <a href="../welcome-home/WelcomeHome.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="clay-btn bg-lavender-clay text-light-on-tertiary-container font-label text-label-lg px-gutter-lg py-gutter-sm rounded-full min-h-[48px] inline-flex items-center justify-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-peach-clay">
+        <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_back</span>
+        <span data-design-text-token="label-lg">All Friends</span>
+      </a>
+
+      <div class="flex items-center gap-gutter-xs" aria-hidden="true">
+        <svg class="w-6 h-6 text-butter-clay" viewBox="0 0 32 32" fill="none">
+          <path d="M16 2L19.5 12.5L30 16L19.5 19.5L16 30L12.5 19.5L2 16L12.5 12.5L16 2Z" fill="currentColor" stroke="#4A322C" stroke-width="2.5" stroke-linejoin="round"></path>
+        </svg>
+        <svg class="w-5 h-5 text-pink-clay" viewBox="0 0 32 32" fill="none">
+          <path d="M16 27C16 27 5 19.5 5 11.5C5 7.9 7.9 5 11.5 5C13.6 5 15.5 6 16 7.5C16.5 6 18.4 5 20.5 5C24.1 5 27 7.9 27 11.5C27 19.5 16 27 16 27Z" fill="currentColor" stroke="#4A322C" stroke-width="2.5" stroke-linejoin="round"></path>
+        </svg>
+      </div>
+    </header>
+
+    <!-- Pop-up PIN Card -->
+    <main class="flex-1 flex items-center justify-center">
+      <section aria-labelledby="pin-title" class="clay-modal bg-light-surface-container-lowest rounded-xl p-gutter-xl w-full flex flex-col items-center gap-gutter-lg">
+        <!-- Cute Blob Avatar -->
+        <div class="w-16 h-16 rounded-full bg-peach-clay border-3 border-cocoa-ink flex items-center justify-center shadow-sm">
+          <svg class="w-10 h-10" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <path d="M7 20C7 12.5 11.5 8 18 8C24.5 8 29 12.5 29 20C29 26 24.5 29 18 29C11.5 29 7 26 7 20Z" fill="#FFF9F2" stroke="#4A322C" stroke-width="2.2"></path>
+            <circle cx="14" cy="18" r="1.8" fill="#4A322C"></circle>
+            <circle cx="22" cy="18" r="1.8" fill="#4A322C"></circle>
+            <path d="M15.5 22C16.5 23.2 19.5 23.2 20.5 22" stroke="#4A322C" stroke-width="2" stroke-linecap="round"></path>
+          </svg>
+        </div>
+
+        <div class="text-center flex flex-col gap-gutter-xs">
+          <h1 id="pin-title" class="font-headline text-headline-lg text-cocoa-ink text-balance" data-design-text-token="headline-lg">
+            Hey <span id="friend-name">Maya</span>!
+          </h1>
+          <p class="font-body text-body-lg text-cocoa-muted" data-design-text-token="body-lg">
+            Enter your secret code
+          </p>
+        </div>
+
+        <!-- 4 PIN Dot Slots -->
+        <div id="pin-dots" class="flex items-center justify-center gap-gutter-md py-gutter-xs" aria-label="Secret code progress">
+          <span class="pin-dot w-5 h-5 rounded-full bg-peach-clay border-2 border-cocoa-ink inline-block"></span>
+          <span class="pin-dot w-5 h-5 rounded-full bg-mint-clay border-2 border-cocoa-ink inline-block"></span>
+          <span class="pin-dot w-5 h-5 rounded-full bg-light-surface-container border-2 border-cocoa-ink inline-block"></span>
+          <span class="pin-dot w-5 h-5 rounded-full bg-light-surface-container border-2 border-cocoa-ink inline-block"></span>
+        </div>
+
+        <!-- Chunky Rounded Number Buttons -->
+        <div class="grid grid-cols-3 gap-gutter-md w-full max-w-[276px]">
+          <button type="button" data-digit="1" data-component-id="button-keypad" data-component-type="button" data-component-variant="icon" class="clay-btn bg-butter-clay text-light-on-butter-container font-headline text-headline-md h-14 rounded-md inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-lavender-clay"><span data-design-text-token="headline-md">1</span></button>
+          <button type="button" data-digit="2" data-component-id="button-keypad" data-component-type="button" data-component-variant="icon" class="clay-btn bg-pink-clay text-light-on-pink-container font-headline text-headline-md h-14 rounded-md inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-lavender-clay"><span data-design-text-token="headline-md">2</span></button>
+          <button type="button" data-digit="3" data-component-id="button-keypad" data-component-type="button" data-component-variant="icon" class="clay-btn bg-mint-clay text-light-on-secondary-container font-headline text-headline-md h-14 rounded-md inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-lavender-clay"><span data-design-text-token="headline-md">3</span></button>
+
+          <button type="button" data-digit="4" data-component-id="button-keypad" data-component-type="button" data-component-variant="icon" class="clay-btn bg-lavender-clay text-light-on-tertiary-container font-headline text-headline-md h-14 rounded-md inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-peach-clay"><span data-design-text-token="headline-md">4</span></button>
+          <button type="button" data-digit="5" data-component-id="button-keypad" data-component-type="button" data-component-variant="icon" class="clay-btn bg-peach-clay text-light-on-primary-container font-headline text-headline-md h-14 rounded-md inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-lavender-clay"><span data-design-text-token="headline-md">5</span></button>
+          <button type="button" data-digit="6" data-component-id="button-keypad" data-component-type="button" data-component-variant="icon" class="clay-btn bg-butter-clay text-light-on-butter-container font-headline text-headline-md h-14 rounded-md inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-lavender-clay"><span data-design-text-token="headline-md">6</span></button>
+
+          <button type="button" data-digit="7" data-component-id="button-keypad" data-component-type="button" data-component-variant="icon" class="clay-btn bg-mint-clay text-light-on-secondary-container font-headline text-headline-md h-14 rounded-md inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-lavender-clay"><span data-design-text-token="headline-md">7</span></button>
+          <button type="button" data-digit="8" data-component-id="button-keypad" data-component-type="button" data-component-variant="icon" class="clay-btn bg-lavender-clay text-light-on-tertiary-container font-headline text-headline-md h-14 rounded-md inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-peach-clay"><span data-design-text-token="headline-md">8</span></button>
+          <button type="button" data-digit="9" data-component-id="button-keypad" data-component-type="button" data-component-variant="icon" class="clay-btn bg-pink-clay text-light-on-pink-container font-headline text-headline-md h-14 rounded-md inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-lavender-clay"><span data-design-text-token="headline-md">9</span></button>
+
+          <button type="button" id="btn-clear" data-component-id="button-keypad" data-component-type="button" data-component-variant="icon" class="clay-btn bg-light-surface-container text-cocoa-ink font-label text-label-sm h-14 rounded-md inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-lavender-clay"><span data-design-text-token="label-sm">Clear</span></button>
+          <button type="button" data-digit="0" data-component-id="button-keypad" data-component-type="button" data-component-variant="icon" class="clay-btn bg-peach-clay text-light-on-primary-container font-headline text-headline-md h-14 rounded-md inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-lavender-clay"><span data-design-text-token="headline-md">0</span></button>
+          <button type="button" id="btn-backspace" aria-label="Delete digit" data-component-id="button-keypad" data-component-type="button" data-component-variant="icon" class="clay-btn bg-light-surface-container text-cocoa-ink h-14 rounded-md inline-flex items-center justify-center focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-lavender-clay"><span class="material-symbols-outlined text-[22px]" aria-hidden="true">backspace</span></button>
+        </div>
+
+        <!-- Primary Unlock Button -->
+        <a id="unlock-link" href="../my-clay-challenges/MyClayChallenges.html?name=Maya" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="clay-btn bg-peach-clay text-light-on-primary-container font-label text-label-lg px-gutter-xl py-gutter-md rounded-full min-h-[52px] w-full max-w-[276px] inline-flex items-center justify-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-4 focus-visible:ring-lavender-clay">
+          <span data-design-text-token="label-lg">See My Challenges!</span>
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
+        </a>
+      </section>
+    </main>
+
+    <footer class="text-center">
+      <p class="font-body text-body-md text-cocoa-muted" data-design-text-token="body-md">
+        No peeking at your friends&#39; photos!
+      </p>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var params = new URLSearchParams(window.location.search);
+      var name = params.get('name') || 'Maya';
+      var nameEl = document.getElementById('friend-name');
+      var unlockLink = document.getElementById('unlock-link');
+      if (nameEl) nameEl.textContent = name;
+      if (unlockLink) unlockLink.href = '../my-clay-challenges/MyClayChallenges.html?name=' + encodeURIComponent(name);
+
+      var digits = ['1', '2'];
+      var dotColors = ['bg-peach-clay', 'bg-mint-clay', 'bg-lavender-clay', 'bg-butter-clay'];
+      var dots = document.querySelectorAll('.pin-dot');
+
+      function renderDots() {
+        dots.forEach(function (dot, idx) {
+          dotColors.forEach(function (c) { dot.classList.remove(c); });
+          dot.classList.remove('bg-light-surface-container');
+          if (idx < digits.length) {
+            dot.classList.add(dotColors[idx]);
+          } else {
+            dot.classList.add('bg-light-surface-container');
+          }
+        });
+      }
+
+      document.querySelectorAll('[data-digit]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          if (digits.length < 4) {
+            digits.push(btn.getAttribute('data-digit'));
+            renderDots();
+          }
+        });
+      });
+
+      var clearBtn = document.getElementById('btn-clear');
+      if (clearBtn) {
+        clearBtn.addEventListener('click', function () {
+          digits = [];
+          renderDots();
+        });
+      }
+
+      var backBtn = document.getElementById('btn-backspace');
+      if (backBtn) {
+        backBtn.addEventListener('click', function () {
+          digits.pop();
+          renderDots();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

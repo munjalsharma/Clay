@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" width="320" height="300">
+  <defs>
+    <radialGradient id="bgGrad" cx="35%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#EAE4F2" stop-opacity="1"/>
+    </radialGradient>
+    <filter id="clay" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#3D342F" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="320" height="300" rx="28" fill="#EAE4F2"/>
+  <rect width="320" height="300" rx="28" fill="url(#bgGrad)" opacity="0.7"/>
+  <ellipse cx="160" cy="252" rx="76" ry="14" fill="rgba(61,52,47,0.10)"/>
+  <g filter="url(#clay)">
+    
+  <path d="M105 225 C82 225 75 198 95 190 C115 182 140 205 135 225 Z" fill="#F2B880"/>
+  <ellipse cx="164" cy="192" rx="68" ry="48" fill="#F4A261"/>
+  <circle cx="136" cy="142" r="44" fill="#F4A261"/>
+  <polygon points="98,116 105,74 134,104" fill="#F4A261"/>
+  <polygon points="140,104 166,74 174,116" fill="#F4A261"/>
+  <polygon points="105,109 109,86 126,104" fill="#F7CAD0"/>
+  <polygon points="147,104 163,86 168,109" fill="#F7CAD0"/>
+  <path d="M114 142 Q122 149 130 142" stroke="#3D342F" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <path d="M144 142 Q152 149 160 142" stroke="#3D342F" stroke-width="4" stroke-linecap="round" fill="none"/>
+  <polygon points="133,152 141,152 137,157" fill="#E5989B"/>
+  <path d="M195 215 C228 215 242 185 226 168" stroke="#E76F51" stroke-width="16" stroke-linecap="round" fill="none"/>
+
+  </g>
+</svg>

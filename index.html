@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Clay Club — Your 3 Sculpting Challenges</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="hero">
+      <div class="hero-pill">
+        <span class="dot-badge" aria-hidden="true"></span>
+        <span>13 Friends &bull; 3 Challenges Each</span>
+      </div>
+      <h1 id="activityTitle">Clay Club</h1>
+      <p id="activitySubtitle" class="subtitle">
+        Tap your name to begin, then enter your 4-digit birthday code (DD-MM).
+      </p>
+    </header>
+
+    <!-- VIEW 1: Mobile-First Participant Picker -->
+    <section id="pickerView" class="clay-card picker-card" aria-label="Select your name">
+      <div class="section-head">
+        <h2>Who's sculpting?</h2>
+        <p class="muted-text">Tap your name bubble below</p>
+      </div>
+
+      <div id="participantGrid" class="name-grid" role="list">
+        <!-- Populated by app.js -->
+      </div>
+
+      <div class="or-divider"><span>or pick from list</span></div>
+
+      <label for="participantSelect" class="sr-only">Choose your name</label>
+      <select id="participantSelect" class="clay-select">
+        <option value="">Select your name...</option>
+      </select>
+    </section>
+
+    <!-- VIEW 2: Name Confirmation & DD-MM 4-Digit PIN Keypad -->
+    <section id="pinView" class="clay-card pin-card hidden" aria-label="Confirm your name and 4-digit DD-MM PIN">
+      <button type="button" id="backToPickerBtn" class="clay-btn btn-small btn-cream back-btn">
+        &larr; Not me
+      </button>
+
+      <div class="pin-identity">
+        <div class="clay-avatar" id="pinAvatar">M</div>
+        <h2 id="pinGreeting">Hi, Maya!</h2>
+        <p class="muted-text">Enter your birthday code <strong>(DD-MM)</strong></p>
+      </div>
+
+      <!-- 4 Puffy Digit Boxes: DD - MM -->
+      <div id="pinBoxes" class="pin-boxes" aria-label="Entered 4-digit code">
+        <div class="pin-box" data-idx="0"></div>
+        <div class="pin-box" data-idx="1"></div>
+        <span class="pin-dash" aria-hidden="true">-</span>
+        <div class="pin-box" data-idx="2"></div>
+        <div class="pin-box" data-idx="3"></div>
+      </div>
+      <div class="pin-labels" aria-hidden="true">
+        <span>DAY</span>
+        <span>MONTH</span>
+      </div>
+
+      <p id="pinError" class="pin-error" role="alert" aria-live="polite"></p>
+
+      <!-- Chunky 0-9 Clay Keypad -->
+      <div class="keypad" role="group" aria-label="PIN keypad">
+        <button type="button" class="key-btn" data-key="1">1</button>
+        <button type="button" class="key-btn" data-key="2">2</button>
+        <button type="button" class="key-btn" data-key="3">3</button>
+        <button type="button" class="key-btn" data-key="4">4</button>
+        <button type="button" class="key-btn" data-key="5">5</button>
+        <button type="button" class="key-btn" data-key="6">6</button>
+        <button type="button" class="key-btn" data-key="7">7</button>
+        <button type="button" class="key-btn" data-key="8">8</button>
+        <button type="button" class="key-btn" data-key="9">9</button>
+        <button type="button" class="key-btn key-action" data-action="clear">Clear</button>
+        <button type="button" class="key-btn" data-key="0">0</button>
+        <button type="button" class="key-btn key-action" data-action="back" aria-label="Backspace">&#9003;</button>
+      </div>
+    </section>
+
+    <!-- VIEW 3: Your 3 Clay Challenges -->
+    <section id="assignmentsView" class="challenges-view hidden" aria-label="Your 3 clay challenges">
+      <div class="clay-card banner-card">
+        <div class="banner-user">
+          <div class="clay-avatar small" id="userAvatar">M</div>
+          <div>
+            <h2 id="userGreeting">Maya's Challenges</h2>
+            <p class="muted-text" id="progressText">0 of 3 sculpted</p>
+          </div>
+        </div>
+        <button type="button" id="switchUserBtn" class="clay-btn btn-small btn-cream">
+          Switch
+        </button>
+      </div>
+
+      <div id="photosGrid" class="challenges-list">
+        <!-- 3 challenge cards populated by app.js -->
+      </div>
+    </section>
+  </main>
+
+  <!-- Opaque Clay Modal Lightbox (No glassmorphism) -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="clay-card lightbox-card">
+      <button type="button" id="lightboxClose" class="clay-btn btn-icon lightbox-close" aria-label="Close">&times;</button>
+      <div class="lightbox-img-wrap">
+        <img id="lightboxImg" src="" alt="" />
+      </div>
+      <h3 id="lightboxTitle"></h3>
+      <p id="lightboxTip" class="muted-text"></p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>Have fun and get your hands messy!</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

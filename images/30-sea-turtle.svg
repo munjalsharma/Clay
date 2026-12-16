@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" width="320" height="300">
+  <defs>
+    <radialGradient id="bgGrad" cx="35%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#E0F2F1" stop-opacity="1"/>
+    </radialGradient>
+    <filter id="clay" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#3D342F" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="320" height="300" rx="28" fill="#E0F2F1"/>
+  <rect width="320" height="300" rx="28" fill="url(#bgGrad)" opacity="0.7"/>
+  <ellipse cx="160" cy="252" rx="76" ry="14" fill="rgba(61,52,47,0.10)"/>
+  <g filter="url(#clay)">
+    
+  <ellipse cx="116" cy="134" rx="22" ry="12" transform="rotate(-35 116 134)" fill="#81B29A"/>
+  <ellipse cx="204" cy="134" rx="22" ry="12" transform="rotate(35 204 134)" fill="#81B29A"/>
+  <ellipse cx="122" cy="212" rx="18" ry="11" transform="rotate(35 122 212)" fill="#81B29A"/>
+  <ellipse cx="198" cy="212" rx="18" ry="11" transform="rotate(-35 198 212)" fill="#81B29A"/>
+  <circle cx="160" cy="96" r="24" fill="#81B29A"/>
+  <ellipse cx="160" cy="170" rx="52" ry="62" fill="#588157"/>
+  <polygon points="160,136 184,154 176,184 144,184 136,154" fill="#A3B18A"/>
+  <circle cx="150" cy="90" r="4" fill="#3D342F"/>
+  <circle cx="170" cy="90" r="4" fill="#3D342F"/>
+
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 300" width="320" height="300">
+  <defs>
+    <radialGradient id="bgGrad" cx="35%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#E8F4FA" stop-opacity="1"/>
+    </radialGradient>
+    <filter id="clay" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#3D342F" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+  <rect width="320" height="300" rx="28" fill="#E8F4FA"/>
+  <rect width="320" height="300" rx="28" fill="url(#bgGrad)" opacity="0.7"/>
+  <ellipse cx="160" cy="252" rx="76" ry="14" fill="rgba(61,52,47,0.10)"/>
+  <g filter="url(#clay)">
+    
+  <path d="M90 184 A70 70 0 0 1 230 184" stroke="#E07A5F" stroke-width="18" fill="none"/>
+  <path d="M108 184 A52 52 0 0 1 212 184" stroke="#F2CC8F" stroke-width="18" fill="none"/>
+  <path d="M126 184 A34 34 0 0 1 194 184" stroke="#81B29A" stroke-width="18" fill="none"/>
+  <g fill="#FFFFFF">
+    <circle cx="96" cy="192" r="28"/>
+    <circle cx="132" cy="186" r="32"/>
+    <circle cx="174" cy="188" r="30"/>
+    <circle cx="212" cy="194" r="26"/>
+    <rect x="94" y="186" width="120" height="34" rx="16"/>
+  </g>
+
+  </g>
+</svg>
