@@ -40,10 +40,14 @@
   let selectedParticipant = null;
   let enteredPin = "";
 
+  const challengeCount = Array.isArray(PARTICIPANTS) && PARTICIPANTS[0] && Array.isArray(PARTICIPANTS[0].items)
+    ? PARTICIPANTS[0].items.length
+    : 2;
+
   if (typeof CLAY_CONFIG !== "undefined") {
     if (CLAY_CONFIG.activityTitle) {
       activityTitleEl.textContent = CLAY_CONFIG.activityTitle;
-      document.title = `${CLAY_CONFIG.activityTitle} — Your 3 Sculpting Challenges`;
+      document.title = `${CLAY_CONFIG.activityTitle} — Your ${challengeCount} Sculpting Challenges`;
     }
     if (CLAY_CONFIG.subtitle) {
       activitySubtitleEl.textContent = CLAY_CONFIG.subtitle;
@@ -243,7 +247,7 @@
     userGreeting.textContent = `${person.name}'s Challenges`;
 
     const doneMap = loadDoneMap();
-    const personDone = doneMap[person.id] || [];
+    const personDone = (doneMap[person.id] || []).filter((i) => i >= 0 && i < person.items.length);
 
     photosGrid.innerHTML = "";
     person.items.forEach((item, index) => {
@@ -286,7 +290,7 @@
 
   function toggleDone(personId, index, card, btn, total) {
     const doneMap = loadDoneMap();
-    const list = new Set(doneMap[personId] || []);
+    const list = new Set((doneMap[personId] || []).filter((i) => i >= 0 && i < total));
 
     if (list.has(index)) {
       list.delete(index);
@@ -418,7 +422,7 @@
 
   // Init
   if (heroCountTextEl && Array.isArray(PARTICIPANTS)) {
-    heroCountTextEl.textContent = `${PARTICIPANTS.length} Friends • 3 Challenges Each`;
+    heroCountTextEl.textContent = `${PARTICIPANTS.length} Friends • ${challengeCount} Challenges Each`;
   }
   renderParticipantPicker();
   replaceHistoryState({ view: "picker" });

@@ -3,7 +3,7 @@
  * CLAY CLUB — PARTICIPANTS & CHALLENGE ASSIGNMENTS
  * ============================================================================
  * Edit this file to customize your 12 friends' names, 4-digit DD-MM birthday
- * PINs, and their 3 pre-assigned clay challenges.
+ * PINs, and their 2 pre-assigned clay challenges.
  *
  * Tips:
  * - `pin`: 4-digit birthday in DDMM format (e.g. "1408" for 14 Aug).
@@ -25,9 +25,8 @@ const PARTICIPANTS = [
     pin: "2108",
     theme: "peach",
     items: [
-      { title: "Clay Hello Kitty", image: "photos/clay-hello-kitty.jpg", tip: "Shape a smooth oval head, add pointy ears, and a tiny pink bow." },
-      { title: "Spotted Mushroom", image: "photos/clay-mushroom.jpg", tip: "Roll a chubby stem and a dome cap with tiny clay spots." },
-      { title: "Mini Clay Acorn", image: "photos/clay-acorn.jpg", tip: "Texture a rounded cap on top of a smooth oval nut." }
+      { title: "Mini Blue Octopus", image: "photos/Kiran sir/octo.jpg", tip: "Roll a smooth round dome head, attach big layered eyes, and tuck small ball tentacles underneath." },
+      { title: "Smiling Green Snail", image: "photos/Kiran sir/snail.jpg", tip: "Shape a curved green body with two eye stalks and rosy cheeks, then coil a brown clay rope into a spiral shell." }
     ]
   },
   {
@@ -36,9 +35,8 @@ const PARTICIPANTS = [
     pin: "1906",
     theme: "mint",
     items: [
-      { title: "Clay Crab", image: "photos/clay-crab.jpg", tip: "Roll a flat round shell, six tiny legs, and two chunky front claws." },
-      { title: "Cute Clay Cloud", image: "photos/clay-cloud.jpg", tip: "Join fluffy white clay puffs together and add a tiny smile." },
-      { title: "Clay Pear", image: "photos/clay-pear.jpg", tip: "Taper one end of a green ball and top with a tiny brown stem." }
+      { title: "Daisy Flower Magnet", image: "photos/Sushil/Clay Flower Magnet _ Color_ White_Yellow _ Size_ Os.jpg", tip: "Press six rounded white petals around a textured yellow center." },
+      { title: "Chubby Yellow Duckling", image: "photos/Sushil/duck.jpg", tip: "Stack a round head onto a plump body, add tiny wings, an orange beak, webbed feet, and a little head tuft." }
     ]
   },
   {
@@ -47,9 +45,8 @@ const PARTICIPANTS = [
     pin: "1802",
     theme: "lavender",
     items: [
-      { title: "Purple Clay Monster", image: "photos/clay-purple-monster.jpg", tip: "Make one big eye in the center and press lime-green spikes down the back." },
-      { title: "Clay Octopus", image: "photos/clay-octopus.jpg", tip: "Roll eight curly tentacles and tuck them under a round head." },
-      { title: "Clay Charm #1", image: "photos/clay-charm-1.jpg", tip: "Sculpt the key shapes first, then press on tiny surface details." }
+      { title: "Twisted-Tentacle Octopus", image: "photos/Namrata/pink octopus.png", tip: "Shape a rounded bell head with big expressive eyes and twist pairs of clay ropes together for the tentacles." },
+      { title: "Flower-Crowned Star", image: "photos/Namrata/star.png", tip: "Flatten a chubby five-point star with a cute smile, rosy cheeks, and a five-petal pink flower on top." }
     ]
   },
   {
@@ -58,9 +55,8 @@ const PARTICIPANTS = [
     pin: "2708",
     theme: "butter",
     items: [
-      { title: "Clay Chicken", image: "photos/clay-chicken.jpg", tip: "Sculpt a plump egg body, tiny wing bumps, and a bright orange beak." },
-      { title: "Clay Penguin", image: "photos/clay-penguin.jpg", tip: "Layer a white belly onto a dark oval body and add tiny flippers." },
-      { title: "Clay Charm #2", image: "photos/clay-charm-2.jpg", tip: "Start with simple spheres and cylinders, then blend the seams." }
+      { title: "Clay Hello Kitty", image: "photos/Munjal/clay Hello kitty 💖.jpg", tip: "Shape a wide oval head with pointy ears, add a pink bow and outfit, tiny whiskers, and a yellow nose." },
+      { title: "Clay Sunflower", image: "photos/Munjal/sunflower.jpg", tip: "Score a crisscross grid on a flat brown center and ring it with rounded yellow petals with center creases." }
     ]
   },
   {
@@ -69,9 +65,8 @@ const PARTICIPANTS = [
     pin: "2109",
     theme: "pink",
     items: [
-      { title: "Clay Rainbow", image: "photos/clay-rainbow.jpg", tip: "Roll colorful clay ropes, arch them together, and tuck fluffy clouds below." },
-      { title: "Clay Pumpkin", image: "photos/clay-pumpkin.jpg", tip: "Score vertical ridges around an orange ball and twist a green stem." },
-      { title: "Clay Charm #3", image: "photos/clay-charm-3.jpg", tip: "Keep proportions balanced and use a toothpick for crisp textures." }
+      { title: "Pretty Bow Duck", image: "photos/Renee/duck.jpeg", tip: "Sculpt a sleek white duck body with a curved neck, bright orange beak and webbed feet, and a pastel pink bow." },
+      { title: "Sitting Clay Panda", image: "photos/Renee/panda.jpg", tip: "Join a round white head and body, press on black ears, eye patches, arms, and feet with tiny white paw pads." }
     ]
   },
   {
@@ -80,9 +75,8 @@ const PARTICIPANTS = [
     pin: "3112",
     theme: "peach",
     items: [
-      { title: "Clay Giraffe", image: "photos/clay-giraffe.jpg", tip: "Stretch a long neck, add tiny ossicones, and press flat brown spots." },
-      { title: "Clay Owl", image: "photos/clay-owl.jpg", tip: "Press two big round eyes and a tiny beak onto a plump teardrop body." },
-      { title: "Clay Charm #4", image: "photos/clay-charm-4.jpg", tip: "Smooth out fingerprints gently before adding tiny finishing accents." }
+      { title: "Ladybug on a Leaf", image: "photos/Gurleen/bug.jpg", tip: "Flatten a veined green leaf base, add tiny white daisy flowers, and perch a spotted red ladybug on top." },
+      { title: "Smiling Clay Lemon", image: "photos/Gurleen/lime.jpg", tip: "Roll a slightly oval yellow fruit with pinched side tips, add a brown stem, a veined green leaf, and rosy cheeks." }
     ]
   },
   {
@@ -91,9 +85,8 @@ const PARTICIPANTS = [
     pin: "1805",
     theme: "mint",
     items: [
-      { title: "Butterfly Clay Charm", image: "photos/clay-butterfly.jpg", tip: "Pinch four teardrop wings in pairs and join them with a slender body." },
-      { title: "Colorful Clay Fish", image: "photos/clay-fish.jpg", tip: "Shape a plump body, fan out a tail fin, and add bright scale dots." },
-      { title: "Clay Charm #5", image: "photos/clay-charm-5.jpg", tip: "Build from largest base shape to smallest details." }
+      { title: "Pastel Pink Octopus", image: "photos/Sukruti/Octo.jpg", tip: "Sculpt a smooth pink dome head over six round ball tentacles and top it off with a tiny bow." },
+      { title: "Smiling Clay Orange", image: "photos/Sukruti/Orange.jpg", tip: "Flatten a plump orange circle, dimple the peel texture lightly, and add two veined green leaves and a sweet face." }
     ]
   },
   {
@@ -102,9 +95,8 @@ const PARTICIPANTS = [
     pin: "2010",
     theme: "lavender",
     items: [
-      { title: "Ladybug on a Leaf", image: "photos/clay-ladybug-leaf.jpg", tip: "Flatten a veined green leaf base and perch a spotted red dome on top." },
-      { title: "Clay Orange", image: "photos/clay-orange.jpg", tip: "Roll a bright sphere, dimple the peel lightly, and add a tiny leaf." },
-      { title: "Clay Charm #6", image: "photos/clay-charm-6.jpg", tip: "Press pieces firmly together so they hold while drying." }
+      { title: "Spotted Caterpillar", image: "photos/Ambuj/caterpillar.jpg", tip: "Arch a row of graduating green spheres into a wiggly body, press flat pink spots on top, and add big eyes." },
+      { title: "Clay Grapes", image: "photos/Ambuj/grape.jpg", tip: "Cluster tiny purple balls into a tapered bunch and top with a veined green leaf and stem." }
     ]
   },
   {
@@ -113,9 +105,8 @@ const PARTICIPANTS = [
     pin: "0701",
     theme: "butter",
     items: [
-      { title: "Flower Magnet", image: "photos/clay-flower-magnet.jpg", tip: "Arrange five rounded petals around a sunny yellow center." },
-      { title: "Christmas Tree", image: "photos/clay-christmas-tree.jpg", tip: "Stack tiered green cones and dot them with colorful mini ornaments." },
-      { title: "Clay Charm #7", image: "photos/clay-charm-7.jpg", tip: "Take your time shaping clean curves and playful facial details." }
+      { title: "Chubby Green Frog", image: "photos/Rupesh/frog.jpg", tip: "Roll a plump green sphere with two pop-up eye domes, tiny front feet, pink cheeks, and a happy smile." },
+      { title: "Clay Pumpkin", image: "photos/Rupesh/pumpkin 🎃.jpg", tip: "Flatten an orange ball slightly, score vertical grooves all around, and add a curved green stem on top." }
     ]
   },
   {
@@ -124,9 +115,8 @@ const PARTICIPANTS = [
     pin: "1805",
     theme: "pink",
     items: [
-      { title: "Clay Grapes", image: "photos/clay-grapes.jpg", tip: "Cluster tiny purple balls into a cone and top with a curly green stem." },
-      { title: "Clay Figure Pick #1", image: "photos/clay-idea-1.png", tip: "Recreate your favorite character or object from this reference!" },
-      { title: "Clay Mini Figure Set", image: "photos/clay-mini-figures.jpg", tip: "Pick one mini figure from the sheet and sculpt it in your style." }
+      { title: "Happy Clay Carrot", image: "photos/Neeraj/carrot.jpg", tip: "Taper an orange cone, score horizontal lines, press on three green leaf drops, and add rosy cheeks." },
+      { title: "Spotted Clay Mushroom", image: "photos/Neeraj/Mushroom 🍄.jpg", tip: "Sit a smooth dome red cap with flat cream spots onto a chubby smiling stem." }
     ]
   },
   {
@@ -135,9 +125,8 @@ const PARTICIPANTS = [
     pin: "0708",
     theme: "peach",
     items: [
-      { title: "Autumn Flower Frame", image: "photos/clay-autumn-frame.jpg", tip: "Shape a mini frame and decorate the corners with warm autumn blooms." },
-      { title: "Clay Figure Pick #2", image: "photos/clay-idea-2.png", tip: "Recreate the featured figure with clean, bold clay shapes." },
-      { title: "Clay Animal Pick", image: "photos/clay-animals-set.jpg", tip: "Choose one adorable creature from this guide to sculpt." }
+      { title: "Smiling Clay Crab", image: "photos/Abbha/Clay Crab 🦀.jpg", tip: "Shape a wide pink oval body, attach six little legs and two chunky split claws, then add a cute smile." },
+      { title: "Cute Clay Strawberry", image: "photos/Abbha/strawberry.jpg", tip: "Taper a red berry shape, poke tiny seed dimples around it, top with green leaves, and add bright eyes." }
     ]
   },
   {
@@ -146,9 +135,8 @@ const PARTICIPANTS = [
     pin: "1908",
     theme: "mint",
     items: [
-      { title: "Clay Collection Pick", image: "photos/clay-collection.jpg", tip: "Pick one standout piece from this collection to recreate in clay." },
-      { title: "Clay Creation Pick", image: "photos/clay-creations-1.jpg", tip: "Choose one fun creation from the sheet and make it yours." },
-      { title: "Clay Project Pick", image: "photos/clay-projects-1.jpg", tip: "Pick a project from this set and sculpt it step by step." }
+      { title: "Mini Christmas Tree", image: "photos/Pallavi/Christmas tree.jpg", tip: "Coil a tapered green rope upward into a swirled tree, dot with red ornaments, and crown with a yellow star." },
+      { title: "Smiling Clay Cloud", image: "photos/Pallavi/Easy and cute fimo cloud.jpg", tip: "Blend puffy white clay mounds into a flat-bottomed cloud and press on shiny eyes, pink cheeks, and a smile." }
     ]
   }
 ];
