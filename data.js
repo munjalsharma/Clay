@@ -44,7 +44,7 @@ const PARTICIPANTS = [
   {
     id: "p3",
     name: "Namrata",
-    pin: "1234",
+    pin: "1802",
     theme: "lavender",
     items: [
       { title: "Purple Clay Monster", image: "photos/clay-purple-monster.jpg", tip: "Make one big eye in the center and press lime-green spikes down the back." },

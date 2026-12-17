@@ -17,7 +17,7 @@ Update the `pin` values in `data.js` to match each person's real `DDMM` birthday
 | --- | --- | --- | --- | --- |
 | Kiran Sir | `2108` | Clay Hello Kitty | Spotted Mushroom | Tiny Espresso Mug |
 | Sushil | `1906` | Clay Crab | Potted Cactus | Crescent Moon |
-| Namrata | `1234` | Purple Clay Monster | Frosted Donut | Little Whale |
+| Namrata | `1802` | Purple Clay Monster | Frosted Donut | Little Whale |
 | Munjal | `2708` | Clay Chicken | Slice of Pizza | Snail with Swirl Shell |
 | Renee | `2109` | Clay Rainbow | Chubby Frog | Teapot |
 | Gurleen | `3112` | Clay Giraffe | Retro Camera | Croissant |
