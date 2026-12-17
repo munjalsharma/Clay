@@ -564,12 +564,27 @@ h1, h2, h3 {
   color: var(--cocoa-muted);
 }
 
+.card-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
 .done-btn {
-  width: 100%;
+  flex: 1;
   min-height: 48px;
   background: var(--cream-canvas);
   color: var(--cocoa-ink);
   font-size: 15px;
+}
+
+.download-btn {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  background: var(--butter);
+  color: var(--butter-text);
+  text-decoration: none;
 }
 
 .done-btn.checked {
@@ -618,6 +633,15 @@ h1, h2, h3 {
   position: absolute;
   top: -14px;
   right: -14px;
+}
+
+.lightbox-download {
+  position: absolute;
+  top: -14px;
+  left: -14px;
+  background: var(--butter);
+  color: var(--butter-text);
+  text-decoration: none;
 }
 
 .lightbox-img-wrap {

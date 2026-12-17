@@ -32,6 +32,7 @@
   const lightbox = document.getElementById("lightbox");
   const lightboxBackdrop = document.getElementById("lightboxBackdrop");
   const lightboxClose = document.getElementById("lightboxClose");
+  const lightboxDownload = document.getElementById("lightboxDownload");
   const lightboxImg = document.getElementById("lightboxImg");
   const lightboxTitle = document.getElementById("lightboxTitle");
   const lightboxTip = document.getElementById("lightboxTip");
@@ -51,6 +52,24 @@
     if (CLAY_CONFIG.subtitle) {
       activitySubtitleEl.textContent = CLAY_CONFIG.subtitle;
     }
+  }
+
+  const DOWNLOAD_ICON_SVG = `
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+      <polyline points="7 10 12 15 17 10" />
+      <line x1="12" y1="15" x2="12" y2="3" />
+    </svg>
+  `;
+
+  function getDownloadFilename(item) {
+    const extMatch = String(item.image || "").match(/\.([a-zA-Z0-9]+)(?:[?#].*)?$/);
+    const ext = extMatch ? extMatch[1].toLowerCase() : "jpg";
+    const slug = String(item.title || "clay-inspo")
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, "-")
+      .replace(/^-+|-+$/g, "") || "clay-inspo";
+    return `${slug}.${ext}`;
   }
 
   function getInitial(name) {
@@ -257,6 +276,7 @@
       const card = document.createElement("article");
       card.className = `challenge-card${isDone ? " is-done" : ""}`;
 
+      const filename = getDownloadFilename(item);
       card.innerHTML = `
         <div class="photo-wrap" tabindex="0" role="button" aria-label="Zoom into ${escapeHtml(item.title)}">
           <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.title)}" loading="lazy" />
@@ -267,9 +287,14 @@
           <h3>${escapeHtml(item.title)}</h3>
           ${item.tip ? `<p class="challenge-tip">${escapeHtml(item.tip)}</p>` : ""}
         </div>
-        <button type="button" class="clay-btn done-btn${isDone ? " checked" : ""}" aria-pressed="${isDone}">
-          ${isDone ? "&#10003; Sculpted!" : "Mark as Sculpted"}
-        </button>
+        <div class="card-actions">
+          <button type="button" class="clay-btn done-btn${isDone ? " checked" : ""}" aria-pressed="${isDone}">
+            ${isDone ? "&#10003; Sculpted!" : "Mark as Sculpted"}
+          </button>
+          <a class="clay-btn btn-icon download-btn" href="${escapeHtml(item.image)}" download="${escapeHtml(filename)}" aria-label="Download ${escapeHtml(item.title)}" title="Download image">
+            ${DOWNLOAD_ICON_SVG}
+          </a>
+        </div>
       `;
 
       const wrap = card.querySelector(".photo-wrap");
@@ -324,6 +349,11 @@
     lightboxImg.alt = item.title;
     lightboxTitle.textContent = item.title;
     lightboxTip.textContent = item.tip || "";
+    if (lightboxDownload) {
+      lightboxDownload.href = item.image;
+      lightboxDownload.download = getDownloadFilename(item);
+      lightboxDownload.setAttribute("aria-label", `Download ${item.title}`);
+    }
     lightbox.classList.remove("hidden");
     document.body.style.overflow = "hidden";
     pushHistoryState({
