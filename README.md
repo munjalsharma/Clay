@@ -7,7 +7,7 @@ A cozy, tactile clay-morphism web app for your clay-making night. Each friend ta
 Edit [`data.js`](data.js) to update:
 - **Names & DD-MM Birthday PINs**: Update `name`, `pin` (4 digits `DDMM`, e.g. `"1408"` for 14 Aug), and `theme` (`"peach"`, `"mint"`, `"lavender"`, `"butter"`, `"pink"`).
 - **Challenge Photos**: Update `image` to any path in `photos/` or `images/` (or a URL), plus `title` and `tip`.
-- **Optional Open Mode**: Set `requirePin: false` in `CLAY_CONFIG` to skip PIN entry.
+- **Optional Open Mode / Backup PIN**: Set `requirePin: false` in `CLAY_CONFIG` to skip PIN entry, or customize `fallbackPin` (currently `"1234"` as a secondary backup password).
 
 ## Participant DD-MM Codes (Organizer Reference)
 
