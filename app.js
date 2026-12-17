@@ -107,6 +107,35 @@
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
 
+  function showPickerView({ clearSession = false } = {}) {
+    selectedParticipant = null;
+    enteredPin = "";
+    if (clearSession) saveUnlockedId(null);
+    participantSelect.value = "";
+    showView(pickerView);
+  }
+
+  function showPinView(person, idx) {
+    selectedParticipant = person;
+    participantSelect.value = person.id;
+    const themeClass = getThemeClass(person, idx);
+    pinAvatar.textContent = getInitial(person.name);
+    setAvatarTheme(pinAvatar, themeClass);
+    pinGreeting.textContent = `Hi, ${person.name}!`;
+    enteredPin = "";
+    pinError.textContent = "";
+    updatePinBoxes();
+    showView(pinView);
+  }
+
+  function pushHistoryState(state) {
+    history.pushState(state, "");
+  }
+
+  function replaceHistoryState(state) {
+    history.replaceState(state, "");
+  }
+
   function renderParticipantPicker() {
     participantGrid.innerHTML = "";
     participantSelect.innerHTML = '<option value="">Select your name...</option>';
@@ -136,23 +165,14 @@
     if (idx === -1) return;
 
     const person = PARTICIPANTS[idx];
-    selectedParticipant = person;
-    participantSelect.value = person.id;
-
     const requirePin = typeof CLAY_CONFIG === "undefined" || CLAY_CONFIG.requirePin !== false;
     if (!requirePin) {
-      unlockParticipant(person, idx);
+      unlockParticipant(person, idx, { historyMode: "push" });
       return;
     }
 
-    const themeClass = getThemeClass(person, idx);
-    pinAvatar.textContent = getInitial(person.name);
-    setAvatarTheme(pinAvatar, themeClass);
-    pinGreeting.textContent = `Hi, ${person.name}!`;
-    enteredPin = "";
-    pinError.textContent = "";
-    updatePinBoxes();
-    showView(pinView);
+    pushHistoryState({ view: "pin", participantId: person.id });
+    showPinView(person, idx);
   }
 
   function updatePinBoxes() {
@@ -191,7 +211,7 @@
     if (!selectedParticipant) return;
     if (enteredPin === String(selectedParticipant.pin)) {
       const idx = PARTICIPANTS.findIndex((p) => p.id === selectedParticipant.id);
-      unlockParticipant(selectedParticipant, idx);
+      unlockParticipant(selectedParticipant, idx, { historyMode: "replace" });
     } else {
       pinError.textContent = "Not quite! Try your DD-MM birthday code.";
       pinBoxesEl.classList.remove("shake");
@@ -204,9 +224,14 @@
     }
   }
 
-  function unlockParticipant(person, idx) {
+  function unlockParticipant(person, idx, { historyMode = "none" } = {}) {
     selectedParticipant = person;
     saveUnlockedId(person.id);
+    if (historyMode === "push") {
+      pushHistoryState({ view: "assignments", participantId: person.id });
+    } else if (historyMode === "replace") {
+      replaceHistoryState({ view: "assignments", participantId: person.id });
+    }
     const themeClass = getThemeClass(person, idx);
     renderAssignments(person, themeClass);
     showView(assignmentsView);
@@ -295,12 +320,24 @@
     lightboxTip.textContent = item.tip || "";
     lightbox.classList.remove("hidden");
     document.body.style.overflow = "hidden";
+    pushHistoryState({
+      view: "lightbox",
+      participantId: selectedParticipant ? selectedParticipant.id : null
+    });
     lightboxClose.focus();
   }
 
-  function closeLightbox() {
+  function hideLightboxUI() {
     lightbox.classList.add("hidden");
     document.body.style.overflow = "";
+  }
+
+  function closeLightbox() {
+    if (history.state && history.state.view === "lightbox") {
+      history.back();
+    } else {
+      hideLightboxUI();
+    }
   }
 
   function escapeHtml(str) {
@@ -318,18 +355,40 @@
   });
 
   backToPickerBtn.addEventListener("click", () => {
-    selectedParticipant = null;
-    enteredPin = "";
-    participantSelect.value = "";
-    showView(pickerView);
+    if (history.state && history.state.view === "pin") {
+      history.back();
+    } else {
+      showPickerView();
+    }
   });
 
   switchUserBtn.addEventListener("click", () => {
-    selectedParticipant = null;
-    enteredPin = "";
-    saveUnlockedId(null);
-    participantSelect.value = "";
-    showView(pickerView);
+    if (history.state && history.state.view === "assignments") {
+      history.back();
+    } else {
+      showPickerView({ clearSession: true });
+    }
+  });
+
+  window.addEventListener("popstate", (e) => {
+    hideLightboxUI();
+    const state = e.state;
+    if (!state || state.view === "picker") {
+      showPickerView({ clearSession: true });
+      return;
+    }
+
+    const idx = PARTICIPANTS.findIndex((p) => p.id === state.participantId);
+    if (idx === -1) {
+      showPickerView({ clearSession: true });
+      return;
+    }
+
+    if (state.view === "pin") {
+      showPinView(PARTICIPANTS[idx], idx);
+    } else if (state.view === "assignments") {
+      unlockParticipant(PARTICIPANTS[idx], idx);
+    }
   });
 
   keypadBtns.forEach((btn) => {
@@ -362,13 +421,14 @@
     heroCountTextEl.textContent = `${PARTICIPANTS.length} Friends • 3 Challenges Each`;
   }
   renderParticipantPicker();
+  replaceHistoryState({ view: "picker" });
   const savedId = getUnlockedId();
   if (savedId) {
     const idx = PARTICIPANTS.findIndex((p) => p.id === savedId);
     if (idx !== -1) {
-      unlockParticipant(PARTICIPANTS[idx], idx);
+      unlockParticipant(PARTICIPANTS[idx], idx, { historyMode: "push" });
       return;
     }
   }
-  showView(pickerView);
+  showPickerView();
 })();
