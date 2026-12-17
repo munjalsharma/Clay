@@ -13,8 +13,8 @@
  */
 
 const CLAY_CONFIG = {
-  activityTitle: "Clay Club",
-  subtitle: "Tap your name to begin, then enter your 4-digit birthday code (DD-MM).",
+  activityTitle: "Squish & Sculpt",
+  subtitle: "Tap your name to unwrap your 2 clay inspo pics—then squish, shape, and make them yours.",
   requirePin: true,
 };
 

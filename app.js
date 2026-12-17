@@ -7,7 +7,6 @@
 
   const activityTitleEl = document.getElementById("activityTitle");
   const activitySubtitleEl = document.getElementById("activitySubtitle");
-  const heroCountTextEl = document.getElementById("heroCountText");
 
   const pickerView = document.getElementById("pickerView");
   const pinView = document.getElementById("pinView");
@@ -47,7 +46,7 @@
   if (typeof CLAY_CONFIG !== "undefined") {
     if (CLAY_CONFIG.activityTitle) {
       activityTitleEl.textContent = CLAY_CONFIG.activityTitle;
-      document.title = `${CLAY_CONFIG.activityTitle} — Your ${challengeCount} Sculpting Challenges`;
+      document.title = `${CLAY_CONFIG.activityTitle} — Your ${challengeCount} Clay Inspos`;
     }
     if (CLAY_CONFIG.subtitle) {
       activitySubtitleEl.textContent = CLAY_CONFIG.subtitle;
@@ -421,9 +420,6 @@
   lightboxBackdrop.addEventListener("click", closeLightbox);
 
   // Init
-  if (heroCountTextEl && Array.isArray(PARTICIPANTS)) {
-    heroCountTextEl.textContent = `${PARTICIPANTS.length} Friends • ${challengeCount} Challenges Each`;
-  }
   renderParticipantPicker();
   replaceHistoryState({ view: "picker" });
   const savedId = getUnlockedId();
